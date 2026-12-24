@@ -11,80 +11,80 @@ Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflipp
 
 ## Features
 
-- [Talk About The Day overview](https://acorbin3.github.io/talk-about-the-day/): Record a minute about your day or your kids' day. Talk About The Day keeps each recording under its date so you can hear it again. iPhone and Android.
-- [An app to record your kids' voices and keep them](https://acorbin3.github.io/talk-about-the-day/record-kids-voices/): Record your kids telling you about their day and keep every recording under its date. Free on iPhone and Android, with no account needed to start.
-- [A voice journal with transcription you can search](https://acorbin3.github.io/talk-about-the-day/voice-journal-with-transcription/): Talk for a minute and get a written transcript you can read and search. 5 free transcripts when you sign in. On iPhone and Android.
-- [An on this day journal you listen to](https://acorbin3.github.io/talk-about-the-day/on-this-day-journal/): Open the app and hear what you recorded on this date a week, a month or years ago. A voice journal with a calendar. Free on iPhone and Android.
-- [Organize voice recordings by date in one journal](https://acorbin3.github.io/talk-about-the-day/organize-voice-recordings-by-date/): Import voice memos and audio files into a journal that files each one under the day it was recorded. Free on iPhone and Android.
-- [A monthly journal summary written from your recordings](https://acorbin3.github.io/talk-about-the-day/monthly-journal-summary/): Premium reads the transcripts in your voice journal and writes a short summary of each month and year, with highlights. On iPhone and Android.
-- [Back up your voice recordings so a lost phone doesn't take them](https://acorbin3.github.io/talk-about-the-day/back-up-voice-recordings/): Keep a cloud copy of your voice journal and restore it on a new phone. Backup is part of Premium, and you can delete it any time.
+- [Talk About The Day overview](https://backflippedstudios.com/talk-about-the-day/): Record a minute about your day or your kids' day. Talk About The Day keeps each recording under its date so you can hear it again. iPhone and Android.
+- [An app to record your kids' voices and keep them](https://backflippedstudios.com/talk-about-the-day/record-kids-voices/): Record your kids telling you about their day and keep every recording under its date. Free on iPhone and Android, with no account needed to start.
+- [A voice journal with transcription you can search](https://backflippedstudios.com/talk-about-the-day/voice-journal-with-transcription/): Talk for a minute and get a written transcript you can read and search. 5 free transcripts when you sign in. On iPhone and Android.
+- [An on this day journal you listen to](https://backflippedstudios.com/talk-about-the-day/on-this-day-journal/): Open the app and hear what you recorded on this date a week, a month or years ago. A voice journal with a calendar. Free on iPhone and Android.
+- [Organize voice recordings by date in one journal](https://backflippedstudios.com/talk-about-the-day/organize-voice-recordings-by-date/): Import voice memos and audio files into a journal that files each one under the day it was recorded. Free on iPhone and Android.
+- [A monthly journal summary written from your recordings](https://backflippedstudios.com/talk-about-the-day/monthly-journal-summary/): Premium reads the transcripts in your voice journal and writes a short summary of each month and year, with highlights. On iPhone and Android.
+- [Back up your voice recordings so a lost phone doesn't take them](https://backflippedstudios.com/talk-about-the-day/back-up-voice-recordings/): Keep a cloud copy of your voice journal and restore it on a new phone. Backup is part of Premium, and you can delete it any time.
 
 ## Guides
 
-- [Questions to ask kids about their day](https://acorbin3.github.io/talk-about-the-day/guides/questions-to-ask-kids-about-their-day/): Specific questions that get more than a shrug, sorted by type, with advice on when to ask and how many.
-- [How to start a family voice journal](https://acorbin3.github.io/talk-about-the-day/guides/how-to-start-family-voice-journal/): Pick a time, pick a question, record a minute and file it by date. A setup that lasts past week two.
-- [How to record your child's voice as they grow](https://acorbin3.github.io/talk-about-the-day/guides/how-to-record-your-childs-voice/): What to capture at each age, how to get clear sound from a phone, and a schedule that shows the change.
-- [Birthday interview questions for kids](https://acorbin3.github.io/talk-about-the-day/guides/birthday-interview-questions-for-kids/): A list of questions to ask every birthday, how to run the interview, and ways to keep the answers.
-- [Rose, bud, thorn: a family check-in for dinner or bedtime](https://acorbin3.github.io/talk-about-the-day/guides/rose-bud-thorn-family-check-in/): What rose, bud and thorn mean and how to run the check-in at dinner or bedtime, with versions for small kids.
-- [End of day reflection questions](https://acorbin3.github.io/talk-about-the-day/guides/end-of-day-reflection-questions/): A four-question nightly set, extra questions for different kinds of days, and ways to keep your answers.
-- [Voice journaling vs written journaling](https://acorbin3.github.io/talk-about-the-day/guides/voice-journaling-vs-written-journaling/): What speaking and writing a journal are each good at, where each falls short, and how to choose.
-- [How to keep a daily journal when you're too tired](https://acorbin3.github.io/talk-about-the-day/guides/how-to-journal-when-tired/): Shrink the entry, attach it to an evening routine, talk instead of writing, and plan for missed nights.
-- [What to do with old voice memos](https://acorbin3.github.io/talk-about-the-day/guides/what-to-do-with-old-voice-memos/): Copy them, sort them, name them by date and put them somewhere you will listen again.
-- [How to transcribe voice memos to text](https://acorbin3.github.io/talk-about-the-day/guides/how-to-transcribe-voice-memos-to-text/): Three ways to get text from a recording, how to improve accuracy, and what to check about privacy.
-- [How to preserve voice recordings for the long term](https://acorbin3.github.io/talk-about-the-day/guides/how-to-preserve-voice-recordings/): Three copies, common formats, clear names and a yearly check: how to keep family recordings safe for decades.
-- [How to record your grandparents' stories](https://acorbin3.github.io/talk-about-the-day/guides/how-to-record-grandparents-stories/): Questions to ask, how to set up a phone recording, and what to do with it afterwards.
-- [Family year in review ideas](https://acorbin3.github.io/talk-about-the-day/guides/family-year-in-review-ideas/): Five formats you can finish in an evening, questions to ask, and how to make it a yearly tradition.
-- [How to send a voice recording to family](https://acorbin3.github.io/talk-about-the-day/guides/how-to-send-voice-recording-to-family/): Send short recordings as a file and long ones as a link, and make them easy for relatives to play.
+- [Questions to ask kids about their day](https://backflippedstudios.com/talk-about-the-day/guides/questions-to-ask-kids-about-their-day/): Specific questions that get more than a shrug, sorted by type, with advice on when to ask and how many.
+- [How to start a family voice journal](https://backflippedstudios.com/talk-about-the-day/guides/how-to-start-family-voice-journal/): Pick a time, pick a question, record a minute and file it by date. A setup that lasts past week two.
+- [How to record your child's voice as they grow](https://backflippedstudios.com/talk-about-the-day/guides/how-to-record-your-childs-voice/): What to capture at each age, how to get clear sound from a phone, and a schedule that shows the change.
+- [Birthday interview questions for kids](https://backflippedstudios.com/talk-about-the-day/guides/birthday-interview-questions-for-kids/): A list of questions to ask every birthday, how to run the interview, and ways to keep the answers.
+- [Rose, bud, thorn: a family check-in for dinner or bedtime](https://backflippedstudios.com/talk-about-the-day/guides/rose-bud-thorn-family-check-in/): What rose, bud and thorn mean and how to run the check-in at dinner or bedtime, with versions for small kids.
+- [End of day reflection questions](https://backflippedstudios.com/talk-about-the-day/guides/end-of-day-reflection-questions/): A four-question nightly set, extra questions for different kinds of days, and ways to keep your answers.
+- [Voice journaling vs written journaling](https://backflippedstudios.com/talk-about-the-day/guides/voice-journaling-vs-written-journaling/): What speaking and writing a journal are each good at, where each falls short, and how to choose.
+- [How to keep a daily journal when you're too tired](https://backflippedstudios.com/talk-about-the-day/guides/how-to-journal-when-tired/): Shrink the entry, attach it to an evening routine, talk instead of writing, and plan for missed nights.
+- [What to do with old voice memos](https://backflippedstudios.com/talk-about-the-day/guides/what-to-do-with-old-voice-memos/): Copy them, sort them, name them by date and put them somewhere you will listen again.
+- [How to transcribe voice memos to text](https://backflippedstudios.com/talk-about-the-day/guides/how-to-transcribe-voice-memos-to-text/): Three ways to get text from a recording, how to improve accuracy, and what to check about privacy.
+- [How to preserve voice recordings for the long term](https://backflippedstudios.com/talk-about-the-day/guides/how-to-preserve-voice-recordings/): Three copies, common formats, clear names and a yearly check: how to keep family recordings safe for decades.
+- [How to record your grandparents' stories](https://backflippedstudios.com/talk-about-the-day/guides/how-to-record-grandparents-stories/): Questions to ask, how to set up a phone recording, and what to do with it afterwards.
+- [Family year in review ideas](https://backflippedstudios.com/talk-about-the-day/guides/family-year-in-review-ideas/): Five formats you can finish in an evening, questions to ask, and how to make it a yearly tradition.
+- [How to send a voice recording to family](https://backflippedstudios.com/talk-about-the-day/guides/how-to-send-voice-recording-to-family/): Send short recordings as a file and long ones as a link, and make them easy for relatives to play.
 
 ## Question lists
 
-- [Questions to ask kids, parents and grandparents](https://acorbin3.github.io/talk-about-the-day/questions/): A random question picker and 28 printable question lists for kids, teens, parents and grandparents.
-- [54 questions to ask toddlers](https://acorbin3.github.io/talk-about-the-day/questions/questions-to-ask-toddlers/): Short, concrete questions for one to three year olds: right now, two choices, today, favorites, silly ones and bedtime.
-- [48 questions to ask preschoolers](https://acorbin3.github.io/talk-about-the-day/questions/questions-to-ask-preschoolers/): Questions for three to five year olds about their day, favorites, pretend play and their own theories of how things work.
-- [48 questions to ask kindergartners](https://acorbin3.github.io/talk-about-the-day/questions/questions-to-ask-kindergartners/): Questions for five and six year olds about the classroom, recess, lunch, classmates and the new things they are learning.
-- [44 questions to ask elementary school kids](https://acorbin3.github.io/talk-about-the-day/questions/questions-for-elementary-kids/): Questions for six to ten year olds on school, recess and clubs, their opinions, proud moments and silly hypotheticals.
-- [50 questions to ask tweens](https://acorbin3.github.io/talk-about-the-day/questions/questions-to-ask-tweens/): Questions for nine to twelve year olds about their interests, school, friends, opinions and growing up, plus quick silly ones.
-- [48 questions to ask teenagers](https://acorbin3.github.io/talk-about-the-day/questions/questions-to-ask-teenagers/): Low-pressure questions for teens: easy openers, school and workload, friends, opinions, the future and family.
-- [46 after school questions for kids](https://acorbin3.github.io/talk-about-the-day/questions/after-school-questions/): After school questions in the order of the school day, plus a set for days when the only answer is "fine".
-- [44 dinner table questions for families](https://acorbin3.github.io/talk-about-the-day/questions/dinner-table-questions/): Dinner questions everyone at the table can answer: the day, the meal, family stories, imagine-if questions and friendly debates.
-- [44 bedtime questions for kids](https://acorbin3.github.io/talk-about-the-day/questions/bedtime-questions-for-kids/): Calm questions for lights out: the day just gone, gentle check-ins, thankful thoughts, tomorrow and dreams.
-- [46 car ride questions for kids](https://acorbin3.github.io/talk-about-the-day/questions/car-ride-questions-for-kids/): Short questions for everyday drives: to school, on the way home, out the window, quick favorites and red-light questions.
-- [46 road trip questions for families](https://acorbin3.github.io/talk-about-the-day/questions/road-trip-questions/): Questions for long drives, by stage of the trip: the first hour, out the window, trip memories, dream trips and story games.
-- [45 first day of school questions](https://acorbin3.github.io/talk-about-the-day/questions/first-day-of-school-questions/): Questions for the night before and the afternoon after the first day, plus a short interview to repeat each year.
-- [45 last day of school questions](https://acorbin3.github.io/talk-about-the-day/questions/last-day-of-school-questions/): End-of-year questions about memories, the teacher, friends, how your child changed, favorites and summer plans.
-- [42 gentle questions for after a hard day](https://acorbin3.github.io/talk-about-the-day/questions/questions-after-a-hard-day/): Gentle openers for after an ordinary bad day: offering to listen, what happened, the feeling and what would help.
-- [45 questions to ask kids about friends](https://acorbin3.github.io/talk-about-the-day/questions/questions-about-friends/): Light, curious questions about who your child spends time with, what makes a good friend and how to handle small bumps.
-- [46 feelings questions for kids](https://acorbin3.github.io/talk-about-the-day/questions/questions-about-feelings/): Questions that help kids put moods into words: naming feelings, good and hard ones, other people's feelings and calming down.
-- [50 funny questions to ask kids](https://acorbin3.github.io/talk-about-the-day/questions/funny-questions-for-kids/): Clean, silly questions for kids: what-ifs, animal nonsense, food fun, grown-ups, inventions and quick giggles.
-- [51 would you rather questions for kids](https://acorbin3.github.io/talk-about-the-day/questions/would-you-rather-for-kids/): Clean would you rather questions for kids in six themes, for the car, the dinner table or the classroom.
-- [60 this or that questions for kids](https://acorbin3.github.io/talk-about-the-day/questions/this-or-that-for-kids/): Quick two-choice questions for kids about food, animals, play, school, seasons and home.
-- [47 get to know you questions for kids](https://acorbin3.github.io/talk-about-the-day/questions/get-to-know-you-questions-for-kids/): Friendly icebreaker questions for classrooms, camps, teams and new friends, with nothing too personal.
-- [50 questions for kids to ask their parents](https://acorbin3.github.io/talk-about-the-day/questions/questions-for-kids-to-ask-parents/): Questions a child can ask a parent about their childhood, school days, life before kids and stories of the child as a baby.
-- [49 questions to ask your mom](https://acorbin3.github.io/talk-about-the-day/questions/questions-to-ask-your-mom/): Questions about your mother's childhood, younger years, motherhood, life now, advice and family history.
-- [47 questions to ask your dad](https://acorbin3.github.io/talk-about-the-day/questions/questions-to-ask-your-dad/): Questions about your father's boyhood, first jobs, fatherhood, life now, lessons learned and family stories.
-- [49 questions to ask grandparents about their childhood](https://acorbin3.github.io/talk-about-the-day/questions/questions-to-ask-grandparents-about-childhood/): Concrete questions about a grandparent's early years: home, food, school, play, holidays and the world as it was.
-- [47 questions for siblings to ask each other](https://acorbin3.github.io/talk-about-the-day/questions/questions-for-siblings/): Questions for brothers and sisters to ask each other: memories, kind words, a know-me quiz, teamwork and the future.
-- [46 family game night questions](https://acorbin3.github.io/talk-about-the-day/questions/family-game-night-questions/): Five question games for family game night: most likely to, guess my answer, finish the sentence, lightning round and debates.
-- [44 New Year reflection questions for families](https://acorbin3.github.io/talk-about-the-day/questions/new-year-reflection-questions-for-families/): Questions for New Year's Eve or New Year's Day: the year just gone, each person's turn, thank yous and the year ahead.
-- [47 time capsule questions](https://acorbin3.github.io/talk-about-the-day/questions/time-capsule-questions/): Questions to answer today and open years later: who you are now, favorites, people, the world, guesses and a message.
+- [Questions to ask kids, parents and grandparents](https://backflippedstudios.com/talk-about-the-day/questions/): A random question picker and 28 printable question lists for kids, teens, parents and grandparents.
+- [54 questions to ask toddlers](https://backflippedstudios.com/talk-about-the-day/questions/questions-to-ask-toddlers/): Short, concrete questions for one to three year olds: right now, two choices, today, favorites, silly ones and bedtime.
+- [48 questions to ask preschoolers](https://backflippedstudios.com/talk-about-the-day/questions/questions-to-ask-preschoolers/): Questions for three to five year olds about their day, favorites, pretend play and their own theories of how things work.
+- [48 questions to ask kindergartners](https://backflippedstudios.com/talk-about-the-day/questions/questions-to-ask-kindergartners/): Questions for five and six year olds about the classroom, recess, lunch, classmates and the new things they are learning.
+- [44 questions to ask elementary school kids](https://backflippedstudios.com/talk-about-the-day/questions/questions-for-elementary-kids/): Questions for six to ten year olds on school, recess and clubs, their opinions, proud moments and silly hypotheticals.
+- [50 questions to ask tweens](https://backflippedstudios.com/talk-about-the-day/questions/questions-to-ask-tweens/): Questions for nine to twelve year olds about their interests, school, friends, opinions and growing up, plus quick silly ones.
+- [48 questions to ask teenagers](https://backflippedstudios.com/talk-about-the-day/questions/questions-to-ask-teenagers/): Low-pressure questions for teens: easy openers, school and workload, friends, opinions, the future and family.
+- [46 after school questions for kids](https://backflippedstudios.com/talk-about-the-day/questions/after-school-questions/): After school questions in the order of the school day, plus a set for days when the only answer is "fine".
+- [44 dinner table questions for families](https://backflippedstudios.com/talk-about-the-day/questions/dinner-table-questions/): Dinner questions everyone at the table can answer: the day, the meal, family stories, imagine-if questions and friendly debates.
+- [44 bedtime questions for kids](https://backflippedstudios.com/talk-about-the-day/questions/bedtime-questions-for-kids/): Calm questions for lights out: the day just gone, gentle check-ins, thankful thoughts, tomorrow and dreams.
+- [46 car ride questions for kids](https://backflippedstudios.com/talk-about-the-day/questions/car-ride-questions-for-kids/): Short questions for everyday drives: to school, on the way home, out the window, quick favorites and red-light questions.
+- [46 road trip questions for families](https://backflippedstudios.com/talk-about-the-day/questions/road-trip-questions/): Questions for long drives, by stage of the trip: the first hour, out the window, trip memories, dream trips and story games.
+- [45 first day of school questions](https://backflippedstudios.com/talk-about-the-day/questions/first-day-of-school-questions/): Questions for the night before and the afternoon after the first day, plus a short interview to repeat each year.
+- [45 last day of school questions](https://backflippedstudios.com/talk-about-the-day/questions/last-day-of-school-questions/): End-of-year questions about memories, the teacher, friends, how your child changed, favorites and summer plans.
+- [42 gentle questions for after a hard day](https://backflippedstudios.com/talk-about-the-day/questions/questions-after-a-hard-day/): Gentle openers for after an ordinary bad day: offering to listen, what happened, the feeling and what would help.
+- [45 questions to ask kids about friends](https://backflippedstudios.com/talk-about-the-day/questions/questions-about-friends/): Light, curious questions about who your child spends time with, what makes a good friend and how to handle small bumps.
+- [46 feelings questions for kids](https://backflippedstudios.com/talk-about-the-day/questions/questions-about-feelings/): Questions that help kids put moods into words: naming feelings, good and hard ones, other people's feelings and calming down.
+- [50 funny questions to ask kids](https://backflippedstudios.com/talk-about-the-day/questions/funny-questions-for-kids/): Clean, silly questions for kids: what-ifs, animal nonsense, food fun, grown-ups, inventions and quick giggles.
+- [51 would you rather questions for kids](https://backflippedstudios.com/talk-about-the-day/questions/would-you-rather-for-kids/): Clean would you rather questions for kids in six themes, for the car, the dinner table or the classroom.
+- [60 this or that questions for kids](https://backflippedstudios.com/talk-about-the-day/questions/this-or-that-for-kids/): Quick two-choice questions for kids about food, animals, play, school, seasons and home.
+- [47 get to know you questions for kids](https://backflippedstudios.com/talk-about-the-day/questions/get-to-know-you-questions-for-kids/): Friendly icebreaker questions for classrooms, camps, teams and new friends, with nothing too personal.
+- [50 questions for kids to ask their parents](https://backflippedstudios.com/talk-about-the-day/questions/questions-for-kids-to-ask-parents/): Questions a child can ask a parent about their childhood, school days, life before kids and stories of the child as a baby.
+- [49 questions to ask your mom](https://backflippedstudios.com/talk-about-the-day/questions/questions-to-ask-your-mom/): Questions about your mother's childhood, younger years, motherhood, life now, advice and family history.
+- [47 questions to ask your dad](https://backflippedstudios.com/talk-about-the-day/questions/questions-to-ask-your-dad/): Questions about your father's boyhood, first jobs, fatherhood, life now, lessons learned and family stories.
+- [49 questions to ask grandparents about their childhood](https://backflippedstudios.com/talk-about-the-day/questions/questions-to-ask-grandparents-about-childhood/): Concrete questions about a grandparent's early years: home, food, school, play, holidays and the world as it was.
+- [47 questions for siblings to ask each other](https://backflippedstudios.com/talk-about-the-day/questions/questions-for-siblings/): Questions for brothers and sisters to ask each other: memories, kind words, a know-me quiz, teamwork and the future.
+- [46 family game night questions](https://backflippedstudios.com/talk-about-the-day/questions/family-game-night-questions/): Five question games for family game night: most likely to, guess my answer, finish the sentence, lightning round and debates.
+- [44 New Year reflection questions for families](https://backflippedstudios.com/talk-about-the-day/questions/new-year-reflection-questions-for-families/): Questions for New Year's Eve or New Year's Day: the year just gone, each person's turn, thank yous and the year ahead.
+- [47 time capsule questions](https://backflippedstudios.com/talk-about-the-day/questions/time-capsule-questions/): Questions to answer today and open years later: who you are now, favorites, people, the world, guesses and a message.
 
 ## Journal prompts
 
-- [Journal prompts for parents, kids and families](https://acorbin3.github.io/talk-about-the-day/journal-prompts/): 14 printable lists of journal prompts for adults, parents, kids and teens, to write or say out loud.
-- [45 daily journal prompts](https://acorbin3.github.io/talk-about-the-day/journal-prompts/daily-journal-prompts/): Prompts for ordinary days: what happened, people, small details, effort and mood, plus one-line finishers.
-- [45 voice journal prompts](https://acorbin3.github.io/talk-about-the-day/journal-prompts/voice-journal-prompts/): Prompts written for speaking: easy openers, stories only a voice can tell, describe-it prompts and one-minute entries.
-- [46 gratitude prompts for kids](https://acorbin3.github.io/talk-about-the-day/journal-prompts/gratitude-prompts-for-kids/): Specific thankful questions for kids about people, home, nature, their own skills and today, plus thank-you ideas.
-- [44 gratitude journal prompts for adults](https://acorbin3.github.io/talk-about-the-day/journal-prompts/gratitude-journal-prompts/): Specific gratitude prompts for adults: people, ordinary comforts, your own life, children, hard days and the wider world.
-- [46 journal prompts for kids](https://acorbin3.github.io/talk-about-the-day/journal-prompts/journal-prompts-for-kids/): Prompts for six to eleven year olds to write, draw or say: about me, my world, imagination, opinions, memories and lists.
-- [45 journal prompts for teens](https://acorbin3.github.io/talk-about-the-day/journal-prompts/journal-prompts-for-teens/): Private, low-pressure prompts for teens about right now, identity, people, opinions, the future and harder days.
-- [45 journal prompts for new parents](https://acorbin3.github.io/talk-about-the-day/journal-prompts/journal-prompts-for-new-parents/): One-minute prompts for the first months: the first days, your baby now, you, nights, helpers and words for your child.
-- [47 journal prompts for your baby's first year](https://acorbin3.github.io/talk-about-the-day/journal-prompts/baby-first-year-journal-prompts/): A parent's prompts for the first year, in order: the beginning, four three-month stretches and a list of firsts.
-- [47 childhood memory prompts](https://acorbin3.github.io/talk-about-the-day/journal-prompts/childhood-memory-prompts/): Prompts about your own early years, starting from small details: home, family, school, play, summers and firsts.
-- [42 end of week reflection prompts](https://acorbin3.github.io/talk-about-the-day/journal-prompts/end-of-week-reflection-prompts/): Weekly review prompts for Friday or Sunday: the week, work, home and family, you, next week and a family version.
-- [42 morning journal prompts](https://acorbin3.github.io/talk-about-the-day/journal-prompts/morning-journal-prompts/): Quick prompts for the start of the day: first thoughts, the plan, how you want to be, yesterday and the bigger picture.
-- [48 one line a day journal prompts](https://acorbin3.github.io/talk-about-the-day/journal-prompts/one-line-a-day-prompts/): Sentence starters for a one-sentence journal: the day, a person, the senses, you, family days and special dates.
-- [44 journal prompts for when you have nothing to say](https://acorbin3.github.io/talk-about-the-day/journal-prompts/prompts-when-you-have-nothing-to-say/): Prompts for blank days: describe what is in front of you, report facts, borrow a structure, ask someone, go backward or small.
-- [46 family year in review prompts](https://acorbin3.github.io/talk-about-the-day/journal-prompts/family-year-in-review-prompts/): Prompts that walk a family through the year: by season, by person, firsts and lasts, funniest moments, places and next year.
+- [Journal prompts for parents, kids and families](https://backflippedstudios.com/talk-about-the-day/journal-prompts/): 14 printable lists of journal prompts for adults, parents, kids and teens, to write or say out loud.
+- [45 daily journal prompts](https://backflippedstudios.com/talk-about-the-day/journal-prompts/daily-journal-prompts/): Prompts for ordinary days: what happened, people, small details, effort and mood, plus one-line finishers.
+- [45 voice journal prompts](https://backflippedstudios.com/talk-about-the-day/journal-prompts/voice-journal-prompts/): Prompts written for speaking: easy openers, stories only a voice can tell, describe-it prompts and one-minute entries.
+- [46 gratitude prompts for kids](https://backflippedstudios.com/talk-about-the-day/journal-prompts/gratitude-prompts-for-kids/): Specific thankful questions for kids about people, home, nature, their own skills and today, plus thank-you ideas.
+- [44 gratitude journal prompts for adults](https://backflippedstudios.com/talk-about-the-day/journal-prompts/gratitude-journal-prompts/): Specific gratitude prompts for adults: people, ordinary comforts, your own life, children, hard days and the wider world.
+- [46 journal prompts for kids](https://backflippedstudios.com/talk-about-the-day/journal-prompts/journal-prompts-for-kids/): Prompts for six to eleven year olds to write, draw or say: about me, my world, imagination, opinions, memories and lists.
+- [45 journal prompts for teens](https://backflippedstudios.com/talk-about-the-day/journal-prompts/journal-prompts-for-teens/): Private, low-pressure prompts for teens about right now, identity, people, opinions, the future and harder days.
+- [45 journal prompts for new parents](https://backflippedstudios.com/talk-about-the-day/journal-prompts/journal-prompts-for-new-parents/): One-minute prompts for the first months: the first days, your baby now, you, nights, helpers and words for your child.
+- [47 journal prompts for your baby's first year](https://backflippedstudios.com/talk-about-the-day/journal-prompts/baby-first-year-journal-prompts/): A parent's prompts for the first year, in order: the beginning, four three-month stretches and a list of firsts.
+- [47 childhood memory prompts](https://backflippedstudios.com/talk-about-the-day/journal-prompts/childhood-memory-prompts/): Prompts about your own early years, starting from small details: home, family, school, play, summers and firsts.
+- [42 end of week reflection prompts](https://backflippedstudios.com/talk-about-the-day/journal-prompts/end-of-week-reflection-prompts/): Weekly review prompts for Friday or Sunday: the week, work, home and family, you, next week and a family version.
+- [42 morning journal prompts](https://backflippedstudios.com/talk-about-the-day/journal-prompts/morning-journal-prompts/): Quick prompts for the start of the day: first thoughts, the plan, how you want to be, yesterday and the bigger picture.
+- [48 one line a day journal prompts](https://backflippedstudios.com/talk-about-the-day/journal-prompts/one-line-a-day-prompts/): Sentence starters for a one-sentence journal: the day, a person, the senses, you, family days and special dates.
+- [44 journal prompts for when you have nothing to say](https://backflippedstudios.com/talk-about-the-day/journal-prompts/prompts-when-you-have-nothing-to-say/): Prompts for blank days: describe what is in front of you, report facts, borrow a structure, ask someone, go backward or small.
+- [46 family year in review prompts](https://backflippedstudios.com/talk-about-the-day/journal-prompts/family-year-in-review-prompts/): Prompts that walk a family through the year: by season, by person, firsts and lasts, funniest moments, places and next year.
 
 ## Common questions
 
@@ -99,7 +99,7 @@ Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflipp
 
 # An app to record your kids' voices and keep them
 
-URL: https://acorbin3.github.io/talk-about-the-day/record-kids-voices/
+URL: https://backflippedstudios.com/talk-about-the-day/record-kids-voices/
 
 Talk About The Day is an app for recording your kids' voices a minute at a time. Tap record, ask about their day, and the recording is saved under that date in a journal you can play back later. It's free to download on iPhone and Android, and you can start without an account.
 
@@ -140,7 +140,7 @@ To send a recording to a grandparent, share it from the entry as an audio file. 
 
 # A voice journal with transcription you can search
 
-URL: https://acorbin3.github.io/talk-about-the-day/voice-journal-with-transcription/
+URL: https://backflippedstudios.com/talk-about-the-day/voice-journal-with-transcription/
 
 Talk About The Day is a voice journal that can write down what you say. Record an entry, tap Generate Transcript, and the text appears under the audio where you can read it and search it. Signing in gets you 5 free transcripts, and Premium makes them unlimited. The app is on iPhone and Android.
 
@@ -173,7 +173,7 @@ Recording and the journal are free. Transcripts need you to sign in, and a signe
 
 # An on this day journal you listen to
 
-URL: https://acorbin3.github.io/talk-about-the-day/on-this-day-journal/
+URL: https://backflippedstudios.com/talk-about-the-day/on-this-day-journal/
 
 Talk About The Day is a voice journal app that brings back what you said on this date in the past. When you open it, an "On this day" card offers a recording from a week, a month, six months or a year or more ago, and you tap to play it. It's free on iPhone and Android.
 
@@ -205,7 +205,7 @@ You can also fill in the past by importing audio you already have. Imported file
 
 # Organize voice recordings by date in one journal
 
-URL: https://acorbin3.github.io/talk-about-the-day/organize-voice-recordings-by-date/
+URL: https://backflippedstudios.com/talk-about-the-day/organize-voice-recordings-by-date/
 
 If you have years of voice recordings scattered around your phone, Talk About The Day can pull them into one journal sorted by date. Import the audio files and each one is filed under the day it was recorded, on a calendar you can browse. Importing is free, and the app is on iPhone and Android.
 
@@ -244,7 +244,7 @@ The app makes its own copy of each file you import and stores it on your phone, 
 
 # A monthly journal summary written from your recordings
 
-URL: https://acorbin3.github.io/talk-about-the-day/monthly-journal-summary/
+URL: https://backflippedstudios.com/talk-about-the-day/monthly-journal-summary/
 
 Talk About The Day is a voice journal that can write a recap of each month for you. With Premium, the app reads the transcripts of that month's recordings and writes a short summary with a list of highlights. There is a review of the whole year too. You can get it on iPhone and Android.
 
@@ -276,7 +276,7 @@ Summaries are a Premium feature. Premium is a monthly or yearly subscription, an
 
 # Back up your voice recordings so a lost phone doesn't take them
 
-URL: https://acorbin3.github.io/talk-about-the-day/back-up-voice-recordings/
+URL: https://backflippedstudios.com/talk-about-the-day/back-up-voice-recordings/
 
 Talk About The Day keeps your voice journal on your phone by default. With Premium, it also backs each recording up to private cloud storage, so you can restore your journal on a new phone or open it on another device. Backup is optional, and you can delete the cloud copies at any time. The app is on iPhone and Android.
 
@@ -309,7 +309,7 @@ Backup stays off until you turn it on. In Settings you can delete all cloud audi
 
 # Questions to ask kids about their day
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/questions-to-ask-kids-about-their-day/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/questions-to-ask-kids-about-their-day/
 
 Ask about one small, specific thing. Questions like who you sat with at lunch or what made you laugh today are easier for a child to answer than how was your day. Pick one or two, ask them at a calm moment, and then listen.
 
@@ -367,7 +367,7 @@ If you record, tell your kids and let them hear it back. Once a year you can ask
 
 # How to start a family voice journal
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/how-to-start-family-voice-journal/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/how-to-start-family-voice-journal/
 
 Pick a time when you are already together, record a minute or two about the day on a phone, and save each recording under its date. Do that most nights and you have a family voice journal. The setup takes five minutes. The routine is the part that needs some thought.
 
@@ -422,7 +422,7 @@ Some things that help: set a reminder on your phone for the time you chose, and 
 
 # How to record your child's voice as they grow
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/how-to-record-your-childs-voice/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/how-to-record-your-childs-voice/
 
 Use the phone you already have, keep it within arm's reach of your child, and record short clips of ordinary talk on a regular schedule. Date every recording and keep a copy somewhere other than the phone. Short clips made often show how a voice changes better than one long recording a year.
 
@@ -480,7 +480,7 @@ A journal app can do the filing for you. Talk About The Day is an app to record 
 
 # Birthday interview questions for kids
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/birthday-interview-questions-for-kids/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/birthday-interview-questions-for-kids/
 
 A birthday interview is a short set of questions you ask your child every year around their birthday, keeping the answers each time. Ask the same 10 to 20 questions each year so the answers can be compared. The lists below are a starting point: trim them for a three-year-old and add to them for a ten-year-old.
 
@@ -552,7 +552,7 @@ For that you need to be able to find last year's. Keep every interview in the sa
 
 # Rose, bud, thorn: a family check-in for dinner or bedtime
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/rose-bud-thorn-family-check-in/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/rose-bud-thorn-family-check-in/
 
 Rose, bud, thorn is a quick check-in where each person shares three things: a rose (something that went well today), a thorn (something that was hard) and a bud (something they are looking forward to). Families use it at dinner or bedtime because everyone gets a turn and it only takes a few minutes.
 
@@ -605,7 +605,7 @@ Talk About The Day is an app for recording your kids' voices that suits this: ta
 
 # End of day reflection questions
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/end-of-day-reflection-questions/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/end-of-day-reflection-questions/
 
 A good end of day reflection needs only three or four questions: what went well, what was hard, and what you want to take into tomorrow. Use the same short set most nights so you don't have to think about the format. The lists below give you more to choose from for different kinds of days.
 
@@ -670,7 +670,7 @@ A journal that returns old entries to you makes this easier. Talk About The Day 
 
 # Voice journaling vs written journaling
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/voice-journaling-vs-written-journaling/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/voice-journaling-vs-written-journaling/
 
 Neither is better for everyone. Voice journaling is faster, easier to keep up when you are tired, and it keeps the sound of your voice. Writing is slower, which helps you think a problem through, and a written page is easier to skim later. Many people use both.
 
@@ -719,7 +719,7 @@ Plenty of people mix the two. One pattern is a one-minute voice entry on weeknig
 
 # How to keep a daily journal when you're too tired
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/how-to-journal-when-tired/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/how-to-journal-when-tired/
 
 Make the entry so small that being tired is no excuse: one sentence, one minute, or one answer to the same question every night. Tie it to something you already do before bed, and let yourself miss a day without quitting. Short entries kept up for a year will tell you more than long ones that stop after a week.
 
@@ -775,7 +775,7 @@ Streak counters work for some people and put others off. If a broken streak make
 
 # What to do with old voice memos
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/what-to-do-with-old-voice-memos/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/what-to-do-with-old-voice-memos/
 
 Copy them somewhere safe first. Then sort them: delete the accidents, name the keepers with a date and who is talking, and put them in one place you will return to. Back up before you sort, so a mistaken delete can be undone. You can stop after any step and still be better off than before.
 
@@ -833,7 +833,7 @@ Talk About The Day can take in audio files you already have and organize voice r
 
 # How to transcribe voice memos to text
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/how-to-transcribe-voice-memos-to-text/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/how-to-transcribe-voice-memos-to-text/
 
 You have three options: use the transcript feature in your recorder app if it has one, run the recording through a speech-to-text app or service, or type it out yourself while listening. Automatic transcription is fast and usually good enough to read and search. Typing is slow, and it is the most reliable way to get names and unclear speech right.
 
@@ -892,7 +892,7 @@ If the recordings are a journal, it helps to have the recorder, the transcript a
 
 # How to preserve voice recordings for the long term
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/how-to-preserve-voice-recordings/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/how-to-preserve-voice-recordings/
 
 Keep at least three copies of each recording on at least two kinds of storage, with one copy away from your home, and check them once a year. Save files in a common format such as M4A, MP3 or WAV, and name them with the date. A recording that lives only on one phone is the one most likely to be lost.
 
@@ -951,7 +951,7 @@ An app can be one of your copies, as long as you know where it keeps the files. 
 
 # How to record your grandparents' stories
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/how-to-record-grandparents-stories/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/how-to-record-grandparents-stories/
 
 Ask permission, sit somewhere quiet, and record on your phone while you ask about specific moments, such as the house they grew up in or their first job. Keep each session under an hour and let them wander off the question. Several short conversations over a few visits are easier on everyone than one long interview.
 
@@ -1012,7 +1012,7 @@ Any recorder works for this. A journal app adds the filing: Talk About The Day s
 
 # Family year in review ideas
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/family-year-in-review-ideas/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/family-year-in-review-ideas/
 
 Choose one small format and do it in the last week of December: a top ten list of the year's moments, a set of questions everyone answers, or a recording of the family talking the year over. Keep the result with the ones from earlier years. Any of the formats below can be done in an evening.
 
@@ -1073,7 +1073,7 @@ Some journal apps will draft the recap for you. Talk About The Day is a voice jo
 
 # How to send a voice recording to family
 
-URL: https://acorbin3.github.io/talk-about-the-day/guides/how-to-send-voice-recording-to-family/
+URL: https://backflippedstudios.com/talk-about-the-day/guides/how-to-send-voice-recording-to-family/
 
 For a short recording, share the audio file straight from your recorder app into a text message or email. For a long one, upload it to cloud storage and send a link, since messaging and email services limit attachment size. Either way, name the recording first so the person receiving it knows what it is.
 
