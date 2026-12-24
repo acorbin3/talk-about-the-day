@@ -178,7 +178,9 @@ main > section#get { border-top: 0; padding-top: 16px; }
 .xbody figure { margin: 0; }
 .xbody figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
 .xbody svg { max-width: 100%; height: auto; display: block; }
-.scroll { overflow-x: auto; }
+.scroll { overflow-x: auto; min-width: 0; }
+.prose > * { min-width: 0; }
+.fhero .noprint { margin-top: 20px; }
 .data { border-collapse: collapse; width: 100%; font-size: 0.96rem; }
 .data th, .data td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); color: var(--soft); }
 .data th { color: var(--ink); font-weight: 700; }
