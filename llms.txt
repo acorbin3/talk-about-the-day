@@ -1,0 +1,50 @@
+# Talk About The Day
+
+> A voice journal for parents: record your family's days and hear them again.
+
+Talk About The Day is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download. Recording and the journal are free, and Premium is an optional monthly or yearly subscription. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/talk-about-the-day/id6761111068)
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.talk_about_the_day)
+
+## Features
+
+- [Talk About The Day overview](https://acorbin3.github.io/talk-about-the-day/): Record a minute about your day or your kids' day. Talk About The Day keeps each recording under its date so you can hear it again. iPhone and Android.
+- [An app to record your kids' voices and keep them](https://acorbin3.github.io/talk-about-the-day/record-kids-voices/): Record your kids telling you about their day and keep every recording under its date. Free on iPhone and Android, with no account needed to start.
+- [A voice journal with transcription you can search](https://acorbin3.github.io/talk-about-the-day/voice-journal-with-transcription/): Talk for a minute and get a written transcript you can read and search. 5 free transcripts when you sign in. On iPhone and Android.
+- [An on this day journal you listen to](https://acorbin3.github.io/talk-about-the-day/on-this-day-journal/): Open the app and hear what you recorded on this date a week, a month or years ago. A voice journal with a calendar. Free on iPhone and Android.
+- [Organize voice recordings by date in one journal](https://acorbin3.github.io/talk-about-the-day/organize-voice-recordings-by-date/): Import voice memos and audio files into a journal that files each one under the day it was recorded. Free on iPhone and Android.
+- [A monthly journal summary written from your recordings](https://acorbin3.github.io/talk-about-the-day/monthly-journal-summary/): Premium reads the transcripts in your voice journal and writes a short summary of each month and year, with highlights. On iPhone and Android.
+- [Back up your voice recordings so a lost phone doesn't take them](https://acorbin3.github.io/talk-about-the-day/back-up-voice-recordings/): Keep a cloud copy of your voice journal and restore it on a new phone. Backup is part of Premium, and you can delete it any time.
+
+## Guides
+
+- [Questions to ask kids about their day](https://acorbin3.github.io/talk-about-the-day/guides/questions-to-ask-kids-about-their-day/): Specific questions that get more than a shrug, sorted by type, with advice on when to ask and how many.
+- [How to start a family voice journal](https://acorbin3.github.io/talk-about-the-day/guides/how-to-start-family-voice-journal/): Pick a time, pick a question, record a minute and file it by date. A setup that lasts past week two.
+- [How to record your child's voice as they grow](https://acorbin3.github.io/talk-about-the-day/guides/how-to-record-your-childs-voice/): What to capture at each age, how to get clear sound from a phone, and a schedule that shows the change.
+- [Birthday interview questions for kids](https://acorbin3.github.io/talk-about-the-day/guides/birthday-interview-questions-for-kids/): A list of questions to ask every birthday, how to run the interview, and ways to keep the answers.
+- [Rose, bud, thorn: a family check-in for dinner or bedtime](https://acorbin3.github.io/talk-about-the-day/guides/rose-bud-thorn-family-check-in/): What rose, bud and thorn mean and how to run the check-in at dinner or bedtime, with versions for small kids.
+- [End of day reflection questions](https://acorbin3.github.io/talk-about-the-day/guides/end-of-day-reflection-questions/): A four-question nightly set, extra questions for different kinds of days, and ways to keep your answers.
+- [Voice journaling vs written journaling](https://acorbin3.github.io/talk-about-the-day/guides/voice-journaling-vs-written-journaling/): What speaking and writing a journal are each good at, where each falls short, and how to choose.
+- [How to keep a daily journal when you're too tired](https://acorbin3.github.io/talk-about-the-day/guides/how-to-journal-when-tired/): Shrink the entry, attach it to an evening routine, talk instead of writing, and plan for missed nights.
+- [What to do with old voice memos](https://acorbin3.github.io/talk-about-the-day/guides/what-to-do-with-old-voice-memos/): Copy them, sort them, name them by date and put them somewhere you will listen again.
+- [How to transcribe voice memos to text](https://acorbin3.github.io/talk-about-the-day/guides/how-to-transcribe-voice-memos-to-text/): Three ways to get text from a recording, how to improve accuracy, and what to check about privacy.
+- [How to preserve voice recordings for the long term](https://acorbin3.github.io/talk-about-the-day/guides/how-to-preserve-voice-recordings/): Three copies, common formats, clear names and a yearly check: how to keep family recordings safe for decades.
+- [How to record your grandparents' stories](https://acorbin3.github.io/talk-about-the-day/guides/how-to-record-grandparents-stories/): Questions to ask, how to set up a phone recording, and what to do with it afterwards.
+- [Family year in review ideas](https://acorbin3.github.io/talk-about-the-day/guides/family-year-in-review-ideas/): Five formats you can finish in an evening, questions to ask, and how to make it a yearly tradition.
+- [How to send a voice recording to family](https://acorbin3.github.io/talk-about-the-day/guides/how-to-send-voice-recording-to-family/): Send short recordings as a file and long ones as a link, and make them easy for relatives to play.
+
+## Common questions
+
+- Is Talk About The Day free? Yes. Recording, the journal and sharing are free, and signing in gets you 5 free transcripts. Premium is an optional subscription that adds cloud backup, unlimited transcripts and summaries.
+- Do I need an account? No. The app starts in guest mode and you can record right away. You only sign in for transcripts, cloud backup and Premium.
+- Where are my recordings stored? On your phone. They are uploaded only when you ask for a transcript, turn on cloud backup or use the other AI features, and the app asks before it sends anything to an AI service.
+- Is the transcript made on my phone? No. Transcripts are made by a cloud AI service, and only when you ask for one. If you don't use cloud backup, the uploaded audio is deleted after it has been transcribed.
+- Does the app have ads? No. There are no ads, and your data is never sold.
+- Can I see where a recording was made? If you turn on location tagging, new recordings are pinned on a memory map. It is optional and off by default.
+
+## Optional
+
+- [Full text of every page](https://acorbin3.github.io/talk-about-the-day/llms-full.txt)
